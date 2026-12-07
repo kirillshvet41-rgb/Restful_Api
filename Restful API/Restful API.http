@@ -1,0 +1,23 @@
+### Створити клієнта з правильними даними
+POST https://localhost:7097/api/clients
+Content-Type: application/json
+
+{
+  "fullName": "Михайло Грушевський",
+  "phoneNumber": "+380671112233", 
+  "email": "mykhailo@example.com",
+  "accountBalance": 1000
+}
+### Отримати всіх клієнтів
+GET https://localhost:7097/api/clients
+
+### Створити клієнта з помилками (Перевірка FluentValidation)
+POST https://localhost:7097/api/clients
+Content-Type: application/json
+
+{
+  "fullName": "Тест",
+  "phoneNumber": "12345", 
+  "email": "bad-email",
+  "accountBalance": 100
+}

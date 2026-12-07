@@ -1,0 +1,14 @@
+C:\Users\Кірілл\source\repos\probka\probka\bin\Debug\net10.0\probka.exe
+C:\Users\Кірілл\source\repos\probka\probka\bin\Debug\net10.0\probka.deps.json
+C:\Users\Кірілл\source\repos\probka\probka\bin\Debug\net10.0\probka.runtimeconfig.json
+C:\Users\Кірілл\source\repos\probka\probka\bin\Debug\net10.0\probka.dll
+C:\Users\Кірілл\source\repos\probka\probka\bin\Debug\net10.0\probka.pdb
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.AssemblyInfoInputs.cache
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.AssemblyInfo.cs
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.csproj.CoreCompileInputs.cache
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.dll
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\refint\probka.dll
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.pdb
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\probka.genruntimeconfig.cache
+C:\Users\Кірілл\source\repos\probka\probka\obj\Debug\net10.0\ref\probka.dll

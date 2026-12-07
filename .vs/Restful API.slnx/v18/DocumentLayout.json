@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\Restful API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23BBEB27-8811-4544-B7AB-3CD0291C7D04}|Restful_API.Tests\\Restful_API.Tests.csproj|c:\\users\\\u043A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\restful api\\restful_api.tests\\reservationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23BBEB27-8811-4544-B7AB-3CD0291C7D04}|Restful_API.Tests\\Restful_API.Tests.csproj|solutionrelative:restful_api.tests\\reservationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{439EFEB0-8399-8FBD-B0FA-B6488925B5BA}|Restful API\\Restful API.csproj|c:\\users\\\u043A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\restful api\\restful api\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{439EFEB0-8399-8FBD-B0FA-B6488925B5BA}|Restful API\\Restful API.csproj|solutionrelative:restful api\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservationServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\Restful API\\Restful_API.Tests\\ReservationServiceTests.cs",
+              "RelativeDocumentMoniker": "Restful_API.Tests\\ReservationServiceTests.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\Restful API\\Restful_API.Tests\\ReservationServiceTests.cs",
+              "RelativeToolTip": "Restful_API.Tests\\ReservationServiceTests.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAADwvxsBAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T18:36:41.411Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\Restful API\\Restful API\\Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "Restful API\\Services\\ReservationService.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0456\u0440\u0456\u043B\u043B\\source\\repos\\Restful API\\Restful API\\Services\\ReservationService.cs",
+              "RelativeToolTip": "Restful API\\Services\\ReservationService.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAADwv/UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T19:59:29.023Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\appsettings.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.staticwebassets.endpoints.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.exe
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.deps.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.runtimeconfig.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.pdb
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\FluentValidation.AspNetCore.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.csproj.AssemblyReference.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.AssemblyInfoInputs.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.AssemblyInfo.cs
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.csproj.CoreCompileInputs.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\scopedcss\bundle\Restful API.styles.css
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful .B3712D64.Up2Date
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\refint\Restful API.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.pdb
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\Restful API.genruntimeconfig.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\ref\Restful API.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\DnsClient.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\MongoDB.Bson.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\MongoDB.Driver.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\SharpCompress.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Snappier.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\ZstdSharp.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.staticwebassets.runtime.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\bin\Debug\net10.0\Restful API.runtimeconfig.dev.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\compressed\dofg0v94lq-{0}-cfll31pbtj-cfll31pbtj.gz
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\compressed\k1e8wdqghd-{0}-xms83inhu7-xms83inhu7.gz
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\compressed\r03v64oomf-{0}-u229fabo0l-u229fabo0l.gz
+C:\Users\Кірілл\source\repos\Restful API\Restful API\obj\Debug\net10.0\compressed\jflwd8m4nj-{0}-jwncz453iq-jwncz453iq.gz

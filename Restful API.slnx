@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Restful API/Restful API.csproj" />
+  <Project Path="Restful_API.Tests/Restful_API.Tests.csproj" Id="23bbeb27-8811-4544-b7ab-3cd0291c7d04" />
+</Solution>
